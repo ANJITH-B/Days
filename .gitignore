@@ -1,7 +1,15 @@
 .DS_Store
 .env
-/node_modules/
+.env.*
+!.env.example
+node_modules/
 
 # React Router
-/.react-router/
-/build/
+.react-router/
+frontend/build/
+
+# Go
+backend/api
+backend/bin/
+*.test
+*.out
